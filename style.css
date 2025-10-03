@@ -1,0 +1,36 @@
+/* Mengatur font sans-serif untuk seluruh teks pada halaman (body) */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f9; /* Latar belakang berwarna lembut (biru muda/abu-abu terang) */
+    color: #333; /* Mengatur warna teks body default menjadi abu-abu gelap */
+    margin: 20px; /* Margin keseluruhan untuk memberi ruang di tepi halaman */
+}
+
+/* Mengubah warna teks heading (h1 dan h2) menjadi biru */
+h1, h2 {
+    color: #0056b3; /* Biru yang sedikit gelap */
+}
+
+/* Mengatur jarak antar paragraf menggunakan properti margin */
+p {
+    /* Margin-bottom menambahkan ruang di bawah setiap paragraf */
+    margin-bottom: 15px; 
+    line-height: 1.6; /* Jarak antar baris agar teks mudah dibaca */
+}
+
+/* Mengatur gaya gambar */
+img {
+    border: 3px solid #0056b3; /* Menambahkan border biru pada gambar */
+    border-radius: 5px; /* Sedikit lengkungan pada sudut border */
+    display: block; /* Memastikan gambar berada di barisnya sendiri */
+    margin-bottom: 20px;
+}
+
+/* Mengatur gaya untuk hyperlink (tautan) */
+a {
+    color: #007bff; /* Warna biru standar untuk tautan */
+    text-decoration: none; /* Menghapus garis bawah pada tautan */
+}
+a:hover {
+    text-decoration: underline; /* Menampilkan garis bawah saat kursor diarahkan ke tautan */
+}
